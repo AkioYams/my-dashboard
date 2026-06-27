@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar__brand">
+        <span class="sidebar__logo">◆</span>
+        <span class="sidebar__title">Dashboard</span>
+      </div>
+      <nav class="sidebar__nav">
+        <a href="#" class="sidebar__link sidebar__link--active">Overview</a>
+        <a href="#" class="sidebar__link">Analytics</a>
+        <a href="#" class="sidebar__link">Projects</a>
+        <a href="#" class="sidebar__link">Settings</a>
+      </nav>
+    </aside>
+
+    <div class="main">
+      <header class="navbar">
+        <button class="navbar__toggle" id="menuToggle" aria-label="Toggle menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <h1 class="navbar__title">Overview</h1>
+        <div class="navbar__actions">
+          <button class="navbar__btn" id="themeToggle" aria-label="Toggle theme">🌙</button>
+          <div class="navbar__avatar">AK</div>
+        </div>
+      </header>
+
+      <main class="content">
+        <section class="cards">
+          <article class="card">
+            <div class="card__header">
+              <h2 class="card__title">Total Users</h2>
+              <span class="card__badge card__badge--up">+12%</span>
+            </div>
+            <p class="card__value" data-target="2847">0</p>
+            <p class="card__subtitle">Active this month</p>
+          </article>
+
+          <article class="card">
+            <div class="card__header">
+              <h2 class="card__title">Revenue</h2>
+              <span class="card__badge card__badge--up">+8%</span>
+            </div>
+            <p class="card__value" data-target="42350" data-prefix="$">$0</p>
+            <p class="card__subtitle">Compared to last month</p>
+          </article>
+
+          <article class="card">
+            <div class="card__header">
+              <h2 class="card__title">Open Tasks</h2>
+              <span class="card__badge card__badge--down">-3%</span>
+            </div>
+            <p class="card__value" data-target="18">0</p>
+            <p class="card__subtitle">Due this week</p>
+          </article>
+
+          <article class="card card--wide">
+            <div class="card__header">
+              <h2 class="card__title">Recent Activity</h2>
+            </div>
+            <ul class="activity-list" id="activityList">
+              <li class="activity-list__item">
+                <span class="activity-list__dot"></span>
+                <span>New user signed up</span>
+                <time>2 min ago</time>
+              </li>
+              <li class="activity-list__item">
+                <span class="activity-list__dot"></span>
+                <span>Project "Alpha" updated</span>
+                <time>1 hr ago</time>
+              </li>
+              <li class="activity-list__item">
+                <span class="activity-list__dot"></span>
+                <span>Monthly report generated</span>
+                <time>3 hrs ago</time>
+              </li>
+            </ul>
+          </article>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
